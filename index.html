@@ -75,11 +75,24 @@ html{scroll-behavior:smooth}
 .window:hover{border-color:var(--mint)}
 }
 @media(max-width:800px){.grid>*{min-width:0}.links{row-gap:10px}.hero .kicker{font-size:11px;letter-spacing:1px}#files{background:none}}
+.lab>*{min-width:0}.lab label{display:block;font-weight:bold}.lab select,.lab button{font:inherit;font-size:16px;border:1px solid #456375;border-radius:8px;background:#102636;color:white;padding:12px;cursor:pointer;min-height:46px;width:100%;margin-top:8px;text-align:left}
+.lab select{max-width:340px}.lab :is(button,select):focus-visible{outline:3px solid #ffc675;outline-offset:2px}
+.lab table{width:100%;border-collapse:collapse;font-size:clamp(12px,1.6vw,16px);text-align:left}
+.lab :is(td,th){padding:14px 2%;border-bottom:1px solid var(--line)}
+.lab th,.lab td:last-child{color:var(--mint)}.lab .note{border:0;margin:0}
+.panel{padding:0 5% 22px}.panel h3{font: bold 21px/1.3 Arial,sans-serif;letter-spacing:-.4px}
+.panel pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#04111b;padding:15px;border-radius:8px;font:14px/1.6 monospace;color:#baedff}
+.lab button:disabled{cursor:default;color:#bacbd6}.lab .right,.lab #advance{background:var(--mint);color:#03141c;font-weight:bold}.lab .wrong{border-color:#ffacb2;color:#ffacb2}
+#feedback:not(:empty){margin:18px 0 12px;line-height:1.5}
+.lab button:enabled:hover{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint)}
+@media(prefers-reduced-motion:no-preference){.lab tbody tr,#feedback:not(:empty),.panel button{animation:reveal .24s ease-out}.lab button{transition:border-color .2s}}
+@media(max-width:450px){.lab :is(td,th){padding:12px 3px}.lab table{font-size:12px}}
+@media(max-width:480px){nav{gap:9px;font-size:13px}header{gap:6px}header .brand img{width:36px;height:36px}}
 </style>
 </head>
 <body id="top">
 <header><a class="brand" href="#top"><img src="alvin-saju.png" alt="AS" width="48" height="48"><span>Alvin Saju</span></a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/alvinsaju9-hub">GitHub ↗</a></nav></header>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#filewatch-demo">Demo</a><a href="#python-quiz">Quiz</a><a href="#about">About</a><a href="https://github.com/alvinsaju9-hub">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
 <div><div class="kicker">Python developer · Jaipur, India</div>
@@ -111,6 +124,16 @@ html{scroll-behavior:smooth}
 <details><summary>How to run a comparison</summary><p>From the project directory, choose an existing folder named demo. Save a snapshot, edit a file inside demo, then check it.</p>
 <code>py -3.12 filewatch.py save demo snapshot.json</code><code>py -3.12 filewatch.py check demo snapshot.json</code></details>
 <details><summary>What the report can tell you</summary><p>Keep the snapshot outside the folder and protect it from edits. The tool detects differences between scans. It cannot identify who changed a file or whether a change was malicious.</p></details></div></section>
+<section class="grid lab" id="filewatch-demo">
+<div><div class="kicker">Interactive / 01</div><h2>FileWatch Lite demo</h2>
+<p>Pick a folder scenario to compare two snapshots. Each letter stands for a sample content hash. A dash means the file is absent. No files leave or enter your device.</p>
+<label for="scenario">Folder scenario</label>
+<select id="scenario"><option value="1">Mixed changes</option><option value="2">Copy a file</option><option value="3">Delete a draft</option><option value="0">No edits</option></select></div>
+<div class="window"><div class="bar">Snapshot comparison <span>Sample data</span></div>
+<table aria-label="File comparison"><thead><tr><th>Path</th><th>Before</th><th>After</th><th>Result</th></tr></thead><tbody id="inventory"></tbody></table><div class="note" id="summary" role="status"></div></div></section>
+<section class="grid lab" id="python-quiz"><div><div class="kicker">Interactive / 02</div><h2>Python review quiz</h2><p>Read four short snippets and predict what happens. Pick one answer, review the explanation, then move on. Retry at the end to reset your score. The examples are plain text.</p></div>
+<div class="window"><div class="bar"><b id="progress"></b><span id="score"></span></div>
+<div class="panel"><h3 tabindex="-1" id="prompt"></h3><pre id="example"></pre><div id="choices"></div><div id="feedback" role="status"></div><button id="advance" hidden>Next question</button></div></div></section>
 <section class="grid" id="about"><div><div class="kicker">About me</div><h2>Learning by<br>testing limits<i>.</i></h2>
 <p>I’m based in Jaipur and studying Python, Linux and networking. I like taking a small problem, finding the edge cases and writing tests that explain what should happen.</p></div>
 <div><details open><summary>What do AutoRefactor’s tests check?</summary><p>Eight policy tests and four file tests cover cases like timeouts, missing input and UTF-8 text. They mock process launches and run on Windows and Linux through GitHub Actions.</p></details>
@@ -118,4 +141,82 @@ html{scroll-behavior:smooth}
 <details><summary>What am I learning next?</summary><p>Linux file permissions and how processes communicate across a network. Both help me understand what a program can access.</p></details>
 <div class="links"><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml">AutoRefactor test results ↗</a></div></div></section>
 </main><footer><span>Alvin Saju · Jaipur, India</span><a href="#top">Back to top ↑</a></footer>
-</body></html>
+<script>
+const scenarios = [
+  {'draft.txt':'A','notes.txt':'B','plan.md':'C'},
+  {'ideas.txt':'D','notes.txt':'E','plan.md':'C'},
+  {'draft.txt':'A','notes.txt':'B','plan.md':'C','copy.md':'C'},
+  {'notes.txt':'B','plan.md':'C'}
+];
+function compare(before, after) {
+  return [...new Set([...Object.keys(before), ...Object.keys(after)])].sort().map(path =>
+    [path, before[path] ?? '—', after[path] ?? '—',
+    !Object.hasOwn(before,path) ? 'New' : !Object.hasOwn(after,path) ? 'Missing' :
+    before[path] === after[path] ? 'Unchanged' : 'Changed']);
+}
+const questions = [
+  ['What happens with an empty list?', 'values = []\nprint(sum(values) / len(values))', ['It prints 0','ZeroDivisionError','It prints None'],1,'The length is zero. Decide what an empty input means before dividing.'],
+  ['What does the second call return?', 'def add(x, items=[]):\n    items.append(x)\n    return items\n\nadd(1)\nadd(2)', ['[2]', '[1]', '[1, 2]'],2,'Python creates the default list once. Use None and create a new list inside the function for independent calls.'],
+  ['Which value gets printed?', 'score = 0\nprint(score or 10)', ['10','0','False'],0,'Zero is falsy. If zero is valid, use an explicit check for None instead of or.'],
+  ['What happens if title is missing?', 'data = {}\nprint(data["title"])', ['It prints None','KeyError','An empty string'],1,'Direct indexing requires the key. Use data.get("title", "Untitled") if a default is appropriate.']
+];
+function grade(index, choice) { return questions[index][3] === choice; }
+const get = id => document.getElementById(id);
+function report() {
+  const rows = compare(scenarios[0],scenarios[Number(get('scenario').value)]);
+  get('inventory').replaceChildren(...rows.map(row=>{
+    const tr=document.createElement('tr');
+    for(const value of row) {
+      const td=document.createElement('td');
+      td.textContent=value;
+      tr.append(td);
+    }
+    return tr;
+  }));
+  get('summary').textContent=['New','Changed','Missing','Unchanged'].map(label=>
+    rows.filter(row=>row[3]===label).length+' '+label.toLowerCase()).join(' · ');
+}
+get('scenario').onchange=report;
+report();
+let index=0, score=0, locked=false;
+function renderQuiz() {
+  locked=false;
+  const [title,code,options]=questions[index];
+  get('progress').textContent='Question '+(index+1)+' / '+questions.length;
+  get('score').textContent='Score '+score+' / '+questions.length;
+  get('prompt').textContent=title;
+  get('example').textContent=code;
+  get('feedback').textContent='';
+  get('advance').hidden=true;
+  get('choices').replaceChildren(...options.map((option,i)=>{
+    const button=document.createElement('button');
+    button.textContent=option;
+    button.onclick=()=>{
+      if(locked)return;
+      locked=true;
+      const correct=grade(index,i);
+      if(correct)score++;
+      const answer=questions[index][3];
+      Array.from(get('choices').children).forEach((b,j)=>{
+        b.disabled=true;
+        if(j===answer)b.className='right';
+        else if(j===i)b.className='wrong';
+      });
+      const last=index===questions.length-1;
+      get('score').textContent=(last?'Final score ':'Score ')+score+' / '+questions.length;
+      get('feedback').textContent=(correct?'Correct. ':'Answer: '+options[answer]+'. ')+questions[index][4]+(last?' Final score '+score+' / '+questions.length+'.':'');
+      get('advance').textContent=last?'Retry quiz':'Next question →';
+      get('advance').hidden=false;
+      get('advance').focus({preventScroll:true});
+    };
+    return button;
+  }));
+}
+get('advance').onclick=()=>{
+  if(!locked)return;
+  if(++index===questions.length){index=0;score=0;}
+  renderQuiz();
+  get('prompt').focus();
+};
+renderQuiz();
+</script></body></html>
