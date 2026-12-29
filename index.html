@@ -130,7 +130,9 @@ html{scroll-behavior:smooth}
 <label for="scenario">Folder scenario</label>
 <select id="scenario"><option value="1">Mixed changes</option><option value="2">Copy a file</option><option value="3">Delete a draft</option><option value="0">No edits</option></select></div>
 <div class="window"><div class="bar">Snapshot comparison <span>Sample data</span></div>
-<table aria-label="File comparison"><thead><tr><th>Path</th><th>Before</th><th>After</th><th>Result</th></tr></thead><tbody id="inventory"></tbody></table><div class="note" id="summary" role="status"></div></div></section>
+<table aria-label="File comparison"><thead><tr><th>Path</th><th>Before</th><th>After</th><th>Result</th></tr></thead><tbody id="inventory"></tbody></table><div class="note" id="summary" role="status"></div>
+<p class="note" style="padding-top:0;max-width:none;font:inherit;font-size:0.95rem"><strong>Renamed a file?</strong> FileWatch compares paths first. Even when the content hash stays the same, the old path shows as <strong>Missing</strong> and the new path as <strong>New</strong>.</p>
+</div></section>
 <section class="grid lab" id="python-quiz"><div><div class="kicker">Interactive / 02</div><h2>Python review quiz</h2><p>Read four short snippets and predict what happens. Pick one answer, review the explanation, then move on. Retry at the end to reset your score. The examples are plain text.</p></div>
 <div class="window"><div class="bar"><b id="progress"></b><span id="score"></span></div>
 <div class="panel"><h3 tabindex="-1" id="prompt"></h3><pre id="example"></pre><div id="choices"></div><div id="feedback" role="status"></div><button id="advance" hidden>Next question</button></div></div></section>
