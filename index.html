@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvin Saju — Python &amp; Application Security</title>
+<meta name="description" content="Alvin Saju, a Python developer in Jaipur. Explore AutoRefactor AI, its security redesign and automated tests.">
+<link rel="icon" href="alvin-saju.png">
+<meta property="og:image" content="https://alvinsaju9-hub.github.io/alvin-saju.png">
+<style>
+*{box-sizing:border-box}
+:root{--mint:#42efcf;--ink:#050f1a;--line:#243441;--grey:#acbecb;color-scheme:dark}
+body{margin:0;background:var(--ink);color:#f5f9fb;font:17px/1.6 Arial,sans-serif}
+main,header,footer{width:min(1120px,89%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--mint)}
+a:focus-visible,summary:focus-visible{outline:3px solid #ffc675;outline-offset:5px}
+header,nav,footer,.links,.brand{display:flex;align-items:center;gap:28px}
+header,footer{justify-content:space-between;padding:20px 0;font-size:15px}
+header,section{border-bottom:1px solid var(--line)}
+.brand{gap:12px;font-weight:bold;letter-spacing:-.4px;font-size:18px}
+.brand img{border-radius:12px;width:48px}
+.hero,.grid{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:4%}
+.hero{padding:64px 0 76px}
+.kicker,small{font: bold 12px/1.6 Consolas,monospace;letter-spacing:1.7px;color:var(--mint);text-transform:uppercase}
+.kicker:before{content:'';display:inline-block;background:var(--mint);width:25px;height:2px;vertical-align:middle;margin-right:12px}
+h1,h2,h3{line-height:1.05;margin:20px 0;letter-spacing:-.06em}
+h1{font-size:clamp(54px,8.2vw,110px)}
+i{color:var(--mint);font-style:normal}
+p{color:var(--grey);max-width:49ch;margin:16px 0 24px}
+.hero p{font-size:clamp(18px,1.6vw,22px);max-width:40ch}
+.links{flex-wrap:wrap;font-size:15px;gap:21px;font-weight:bold;margin-top:30px}
+.cta{padding:13px 20px;border-radius:8px;background:var(--mint);color:var(--ink)}
+.cta:hover{background:white;color:#06131c}
+.art{display:grid;place-items:center;position:relative;aspect-ratio:1}
+.art svg{position:absolute;width:100%;height:100%}
+.art img{width:52%;border-radius:50%;position:relative}
+.grid{padding:76px 0;grid-template-columns:1fr 1.1fr;gap:7%}
+h2{font-size:clamp(38px,4.2vw,60px)}
+.window{background:#0b1c2a;border:1px solid #2a4252;border-radius:16px;overflow:hidden}
+.bar,.note{font:13px/1.6 monospace;color:#b7cbd6;padding:18px 22px}
+.bar{border-bottom:1px solid var(--line)}
+.bar span{float:right;color:var(--mint)}
+code{display:block;font:clamp(12px,1.12vw,15px)/2 monospace;overflow-wrap:anywhere;padding:5px 18px}
+.del{background:#321f2b;color:#ffb4b7}.add{background:#0c352f;color:#7ff7d4}
+.note{border-top:1px solid var(--line);margin-top:18px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{font-size:16px;margin-bottom:5px}
+footer{color:var(--grey);padding:32px 0}
+@media(max-width:800px){.grid,.hero{grid-template-columns:1fr;gap:28px;padding:48px 0}.art{width:min(78%,330px);margin:auto}.hero h1{font-size:clamp(50px,13vw,84px)}nav{gap:16px}.brand span{display:none}header{padding:9px 0}footer,nav{font-size:14px}.links{gap:16px}.grid p{max-width:60ch}code{padding:6px 12px}.note,.bar{padding:14px}}
+</style>
+</head>
+<body id="top">
+<header><a class="brand" href="#top"><img src="alvin-saju.png" alt="AS" width="48" height="48"><span>Alvin Saju</span></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/alvinsaju9-hub">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="kicker">Python developer · Jaipur, India</div>
+<h1>Alvin Saju<i>.</i></h1>
+<p>I build Python tools and explore application security. My latest project helps developers review AI-generated fixes before running them.</p>
+<div class="links"><a class="cta" href="#work">Explore my work ↓</a><a href="https://github.com/alvinsaju9-hub">GitHub profile ↗</a></div></div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 500 500" fill="none" stroke="#30dfbe">
+<ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.130" transform="rotate(-52.00 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.139" transform="rotate(-48.35 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.148" transform="rotate(-44.70 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.157" transform="rotate(-41.05 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.166" transform="rotate(-37.40 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.175" transform="rotate(-33.75 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.184" transform="rotate(-30.10 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.193" transform="rotate(-26.45 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.202" transform="rotate(-22.80 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.211" transform="rotate(-19.15 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.220" transform="rotate(-15.50 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.229" transform="rotate(-11.85 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.238" transform="rotate(-8.20 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.247" transform="rotate(-4.55 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.256" transform="rotate(-0.90 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.265" transform="rotate(2.75 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.274" transform="rotate(6.40 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.283" transform="rotate(10.05 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.292" transform="rotate(13.70 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.301" transform="rotate(17.35 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.310" transform="rotate(21.00 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.319" transform="rotate(24.65 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.328" transform="rotate(28.30 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.337" transform="rotate(31.95 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.346" transform="rotate(35.60 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.355" transform="rotate(39.25 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.364" transform="rotate(42.90 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.373" transform="rotate(46.55 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.382" transform="rotate(50.20 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.391" transform="rotate(53.85 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.400" transform="rotate(57.50 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.409" transform="rotate(61.15 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.418" transform="rotate(64.80 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.427" transform="rotate(68.45 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.436" transform="rotate(72.10 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.445" transform="rotate(75.75 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.454" transform="rotate(79.40 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.463" transform="rotate(83.05 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.472" transform="rotate(86.70 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.481" transform="rotate(90.35 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.490" transform="rotate(94.00 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.499" transform="rotate(97.65 250 250)"/></svg><img src="alvin-saju.png" alt=""></div></section>
+<section id="work" class="grid">
+<div><div class="kicker">Featured project</div><h2>AutoRefactor AI</h2>
+<p>The first version ran model suggestions automatically. I moved testing into a separate command-line tool. Now the web app shows each proposed change and leaves the decision to the reviewer.</p>
+<small>Python 3.12 · Streamlit · Groq</small>
+<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/AutoRefactor-AI">View source ↗</a><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md">Security case study ↗</a></div></div>
+<div class="window"><div class="bar">scores.py <span>Example diff</span></div>
+<code>  def average(scores):</code>
+<code class="del">− return sum(scores) / len(scores)</code>
+<code class="add">+ if not scores:<br>+ &nbsp;&nbsp;&nbsp; return 0.0<br>+ return sum(scores) / len(scores)</code>
+<div class="note">Review question<br>Should an empty list count as a score of zero? In this example, the test says yes.</div>
+</div></section>
+<section class="grid" id="about"><div><div class="kicker">About me</div><h2>Learning by<br>testing limits<i>.</i></h2>
+<p>I’m based in Jaipur and studying Python, Linux and networking. I like taking a small problem, finding the edge cases and writing tests that explain what should happen.</p></div>
+<div><details open><summary>What do the tests check?</summary><p>Eight policy tests and four file tests cover cases like timeouts, missing input and UTF-8 text. They mock process launches and run on Windows and Linux through GitHub Actions.</p></details>
+<details><summary>Can the runner isolate untrusted code?</summary><p>No. A timeout and a smaller environment help with some risks, but the local runner still has the user’s permissions. It is only for trusted files.</p></details>
+<details><summary>What am I learning next?</summary><p>Linux file permissions and how processes communicate across a network. Both help me understand what a program can access.</p></details>
+<div class="links"><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml">View test results ↗</a></div></div></section>
+</main><footer><span>Alvin Saju · Jaipur, India</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
