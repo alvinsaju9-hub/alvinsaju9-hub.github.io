@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alvin Saju — Python &amp; Application Security</title>
-<meta name="description" content="Alvin Saju, a Python developer in Jaipur. Explore AutoRefactor AI, its security redesign and automated tests.">
+<meta name="description" content="Alvin Saju, a Python developer in Jaipur. Explore AutoRefactor AI, try the FileWatch Lite demo and take a Python code review quiz.">
 <link rel="icon" href="alvin-saju.png">
 <meta property="og:image" content="https://alvinsaju9-hub.github.io/alvin-saju.png">
 <style>
@@ -88,6 +88,35 @@ html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:no-preference){.lab tbody tr,#feedback:not(:empty),.panel button{animation:reveal .24s ease-out}.lab button{transition:border-color .2s}}
 @media(max-width:450px){.lab :is(td,th){padding:12px 3px}.lab table{font-size:12px}}
 @media(max-width:480px){nav{gap:9px;font-size:13px}header{gap:6px}header .brand img{width:36px;height:36px}}
+.lab select{max-width:none}
+.edits{border:0;margin:18px 0 0;padding:0;min-width:0}
+.edits legend{color:var(--grey);font-size:15px;padding:0}
+.edit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}
+.edits label{display:flex;align-items:center;gap:9px;min-height:46px;padding:8px 10px;cursor:pointer;font:15px/1.35 Arial,sans-serif;border:1px solid var(--line);border-radius:8px}
+.edits input{width:18px;height:18px;accent-color:var(--mint);margin:0;flex:none}
+.edits label:has(:checked){border-color:#30756d;background:#0b302e}
+.edits label:focus-within{outline:3px solid #ffc675;outline-offset:1px}
+.lab th[scope=row]{color:#f5f9fb;font-weight:normal;overflow-wrap:anywhere}
+.lab td[data-result=New]{color:#70ddff}
+.lab td[data-result=Changed]{color:#ffca83}
+.lab td[data-result=Missing]{color:#ffacb2}
+#summary{font:15px/1.6 Arial,sans-serif;background:#081824}
+#insight{margin:0;padding:16px 22px;color:#d4e4ec;font-size:16px;max-width:none}
+.lab .bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px}
+.lab .bar span{float:none}
+#choices button.right:disabled{color:var(--ink)}
+#choices button.wrong:disabled{color:#ffb4b7}
+#advance{scroll-margin-block:20px}
+#review{margin-top:18px;font-size:16px}
+#review ul{padding-left:20px;color:var(--grey)}
+#review li+li{margin-top:12px}
+#review strong{color:white}
+.lab a{color:var(--mint)}
+.lab .links{margin-top:16px}
+@media(prefers-reduced-motion:no-preference){.edits label{transition:background-color .18s,border-color .18s}}
+@media(max-width:1030px){.edits label{font-size:14px;padding:8px;gap:6px;overflow-wrap:anywhere}}
+@media(max-width:420px){.lab .bar,#insight,#summary{padding:14px}}
+@media(max-width:360px){.edit-grid{grid-template-columns:1fr}header{flex-wrap:wrap}nav{flex-wrap:wrap}.lab table{table-layout:fixed}.lab :is(th,td){overflow-wrap:anywhere}.lab th:last-child{width:29%}}
 </style>
 </head>
 <body id="top">
@@ -105,7 +134,7 @@ html{scroll-behavior:smooth}
 <div><div class="kicker">01 / AI code review</div><h2>AutoRefactor AI</h2>
 <p>The first version ran model suggestions automatically. I moved testing into a separate command-line tool. Now the web app shows each proposed change and leaves the decision to the reviewer.</p>
 <small>Python 3.12 · Streamlit · Groq</small>
-<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/AutoRefactor-AI">View source ↗</a><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md">Security case study ↗</a></div></div>
+<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/AutoRefactor-AI">View source ↗</a><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md">Security case study ↗</a><a href="#python-quiz">Try the review quiz ↓</a></div></div>
 <div class="window"><div class="bar">scores.py <span>Example diff</span></div>
 <code>  def average(scores):</code>
 <code class="del">− return sum(scores) / len(scores)</code>
@@ -116,7 +145,7 @@ html{scroll-behavior:smooth}
 <div><div class="kicker">02 / File integrity</div><h2>FileWatch Lite</h2>
 <p>Did a file change even though its size stayed the same? FileWatch compares SHA-256 hashes against a saved folder snapshot. Run it when you want a report. Your files stay on your computer.</p>
 <small>Python 3.12 · Standard library</small>
-<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows">Try the Windows demo ↗</a><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/filewatch.py">View source ↗</a></div>
+<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows">Try the Windows demo ↗</a><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/filewatch.py">View source ↗</a><a href="#filewatch-demo">Compare sample files ↓</a></div>
 <p><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/actions/workflows/tests.yml">Six tests on Windows and Linux ↗</a></p></div>
 <div class="window"><div class="bar">FileWatch Lite <span>Sample report</span></div>
 <div class="result"><b>NEW</b><span>ideas.txt</span><b>CHANGED</b><span>notes.txt</span><b>MISSING</b><span>draft.txt</span></div>
@@ -126,16 +155,41 @@ html{scroll-behavior:smooth}
 <details><summary>What the report can tell you</summary><p>Keep the snapshot outside the folder and protect it from edits. The tool detects differences between scans. It cannot identify who changed a file or whether a change was malicious.</p></details></div></section>
 <section class="grid lab" id="filewatch-demo">
 <div><div class="kicker">Interactive / 01</div><h2>FileWatch Lite demo</h2>
-<p>Pick a folder scenario to compare two snapshots. Each letter stands for a sample content hash. A dash means the file is absent. No files leave or enter your device.</p>
+<p>Pick a preset or toggle individual edits to change the second snapshot. Compare each path before and after. Letters stand for sample content hashes. A dash means the file is absent.</p>
 <label for="scenario">Folder scenario</label>
-<select id="scenario"><option value="1">Mixed changes</option><option value="2">Copy a file</option><option value="3">Delete a draft</option><option value="0">No edits</option></select></div>
+<select id="scenario">
+  <option value="7">Mixed changes</option>
+  <option value="8">Copy a file</option>
+  <option value="4">Delete a draft</option>
+  <option value="0">No edits</option>
+  <option value="custom" disabled>Custom edits</option>
+</select>
+<fieldset class="edits">
+  <legend>Sample edits · No access to your files</legend>
+  <div class="edit-grid">
+    <label><input type="checkbox" value="1">Add ideas.txt</label>
+    <label><input type="checkbox" value="2">Edit notes.txt</label>
+    <label><input type="checkbox" value="4">Remove draft.txt</label>
+    <label><input type="checkbox" value="8">Copy plan.md</label>
+  </div>
+</fieldset>
+</div>
 <div class="window"><div class="bar">Snapshot comparison <span>Sample data</span></div>
-<table aria-label="File comparison"><thead><tr><th>Path</th><th>Before</th><th>After</th><th>Result</th></tr></thead><tbody id="inventory"></tbody></table><div class="note" id="summary" role="status"></div>
+<table aria-label="File comparison"><thead><tr><th scope="col">Path</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Result</th></tr></thead><tbody id="inventory"></tbody></table>
+<div class="note" id="summary" role="status" aria-atomic="true"></div>
+<p id="insight"></p>
 <p class="note" style="padding-top:0;max-width:none;font:inherit;font-size:0.95rem"><strong>Renamed a file?</strong> FileWatch compares paths first. Even when the content hash stays the same, the old path shows as <strong>Missing</strong> and the new path as <strong>New</strong>.</p>
+<noscript>Enable JavaScript to compare these sample files.</noscript>
 </div></section>
-<section class="grid lab" id="python-quiz"><div><div class="kicker">Interactive / 02</div><h2>Python review quiz</h2><p>Read four short snippets and predict what happens. Pick one answer, review the explanation, then move on. Retry at the end to reset your score. The examples are plain text.</p></div>
+<section class="grid lab" id="python-quiz"><div><div class="kicker">Interactive / 02</div><h2>Python review quiz</h2>
+<p>Predict what happens in six short Python snippets. Choose an answer for instant feedback, then select Next question. Review any mistakes at the end or choose Retry quiz for a fresh score.</p>
+<small>Text only · No Python runs</small>
+<noscript>Enable JavaScript to take the quiz.</noscript></div>
 <div class="window"><div class="bar"><b id="progress"></b><span id="score"></span></div>
-<div class="panel"><h3 tabindex="-1" id="prompt"></h3><pre id="example"></pre><div id="choices"></div><div id="feedback" role="status"></div><button id="advance" hidden>Next question</button></div></div></section>
+<div class="panel"><h3 tabindex="-1" id="prompt"></h3><pre id="example"></pre><div id="choices" role="group" aria-labelledby="prompt"></div>
+<div id="feedback" role="status" aria-atomic="true"></div>
+<details id="review" hidden><summary>Review missed answers</summary><ul id="mistakes"></ul></details>
+<button id="advance" type="button" hidden>Next question</button></div></div></section>
 <section class="grid" id="about"><div><div class="kicker">About me</div><h2>Learning by<br>testing limits<i>.</i></h2>
 <p>I’m based in Jaipur and studying Python, Linux and networking. I like taking a small problem, finding the edge cases and writing tests that explain what should happen.</p></div>
 <div><details open><summary>What do AutoRefactor’s tests check?</summary><p>Eight policy tests and four file tests cover cases like timeouts, missing input and UTF-8 text. They mock process launches and run on Windows and Linux through GitHub Actions.</p></details>
@@ -144,43 +198,77 @@ html{scroll-behavior:smooth}
 <div class="links"><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml">AutoRefactor test results ↗</a></div></div></section>
 </main><footer><span>Alvin Saju · Jaipur, India</span><a href="#top">Back to top ↑</a></footer>
 <script>
-const scenarios = [
-  {'draft.txt':'A','notes.txt':'B','plan.md':'C'},
-  {'ideas.txt':'D','notes.txt':'E','plan.md':'C'},
-  {'draft.txt':'A','notes.txt':'B','plan.md':'C','copy.md':'C'},
-  {'notes.txt':'B','plan.md':'C'}
-];
+const baseline = {'draft.txt':'A', 'notes.txt':'B', 'plan.md':'C'};
+function snapshot(edits) {
+  const after = {...baseline};
+  if (edits & 1) after['ideas.txt'] = 'D';
+  if (edits & 2) after['notes.txt'] = 'E';
+  if (edits & 4) delete after['draft.txt'];
+  if (edits & 8) after['copy.md'] = baseline['plan.md'];
+  return after;
+}
 function compare(before, after) {
-  return [...new Set([...Object.keys(before), ...Object.keys(after)])].sort().map(path =>
-    [path, before[path] ?? '—', after[path] ?? '—',
-    !Object.hasOwn(before,path) ? 'New' : !Object.hasOwn(after,path) ? 'Missing' :
-    before[path] === after[path] ? 'Unchanged' : 'Changed']);
+  const paths = new Set([...Object.keys(before), ...Object.keys(after)]);
+  return [...paths].sort().map(path => {
+    const existed = Object.hasOwn(before, path);
+    const exists = Object.hasOwn(after, path);
+    const result = !existed ? 'New' : !exists ? 'Missing' :
+      before[path] === after[path] ? 'Unchanged' : 'Changed';
+    return [path, existed ? before[path] : '—', exists ? after[path] : '—', result];
+  });
 }
 const questions = [
   ['What happens with an empty list?', 'values = []\nprint(sum(values) / len(values))', ['It prints 0','ZeroDivisionError','It prints None'],1,'The length is zero. Decide what an empty input means before dividing.'],
   ['What does the second call return?', 'def add(x, items=[]):\n    items.append(x)\n    return items\n\nadd(1)\nadd(2)', ['[2]', '[1]', '[1, 2]'],2,'Python creates the default list once. Use None and create a new list inside the function for independent calls.'],
   ['Which value gets printed?', 'score = 0\nprint(score or 10)', ['10','0','False'],0,'Zero is falsy. If zero is valid, use an explicit check for None instead of or.'],
-  ['What happens if title is missing?', 'data = {}\nprint(data["title"])', ['It prints None','KeyError','An empty string'],1,'Direct indexing requires the key. Use data.get("title", "Untitled") if a default is appropriate.']
+  ['What happens if title is missing?', 'data = {}\nprint(data["title"])', ['It prints None','KeyError','An empty string'],1,'Direct indexing requires the key. Use data.get("title", "Untitled") if a default is appropriate.'],
+  ['How many paths stay in the original list?', 'paths = ["a", "b"]\nbackup = paths\nbackup.pop()\nprint(len(paths))', ['2', '0', '1'],2,'Both names point to one list. Use paths.copy() if removing a path from the backup should leave the original alone.'],
+  ['Which files pass this filter?', 'files = ["a.txt", "b.txt.old"]\nprint([f for f in files if ".txt" in f])', ['Both files', 'Only a.txt', 'Neither file'],0,'The in operator matches text anywhere in the name. Use f.endswith(".txt") to check the final extension.']
 ];
 function grade(index, choice) { return questions[index][3] === choice; }
 const get = id => document.getElementById(id);
+const preset = get('scenario');
+const edits = Array.from(document.querySelectorAll('.edits input'));
 function report() {
-  const rows = compare(scenarios[0],scenarios[Number(get('scenario').value)]);
-  get('inventory').replaceChildren(...rows.map(row=>{
-    const tr=document.createElement('tr');
-    for(const value of row) {
-      const td=document.createElement('td');
-      td.textContent=value;
-      tr.append(td);
-    }
+  const mask = edits.reduce((bits, box) => box.checked ? bits | Number(box.value) : bits, 0);
+  preset.value = Array.from(preset.options).some(o => o.value === String(mask)) ? String(mask) : 'custom';
+  const rows = compare(baseline, snapshot(mask));
+  get('inventory').replaceChildren(...rows.map(row => {
+    const tr = document.createElement('tr');
+    row.forEach((value, column) => {
+      const cell = document.createElement(column === 0 ? 'th' : 'td');
+      if (column === 0) cell.scope = 'row';
+      if (column === 3) cell.dataset.result = value;
+      cell.textContent = value;
+      tr.append(cell);
+    });
     return tr;
   }));
-  get('summary').textContent=['New','Changed','Missing','Unchanged'].map(label=>
-    rows.filter(row=>row[3]===label).length+' '+label.toLowerCase()).join(' · ');
+  get('summary').textContent = ['New','Changed','Missing','Unchanged'].map(label =>
+    rows.filter(row => row[3] === label).length + ' ' + label.toLowerCase()).join(' · ');
+  get('insight').textContent = mask & 8 ? 'copy.md has the same content as plan.md. Its path is new, so it counts as a new file.'
+    : mask & 2 ? 'notes.txt kept its name. The change from B to E reveals an edit even if the file size stayed the same.'
+    : mask & 4 ? 'draft.txt is missing from the second snapshot. The comparison alone cannot tell whether it moved or was deleted.'
+    : mask & 1 ? 'ideas.txt appears only in the second snapshot. All three original paths still match.'
+    : 'Every path and hash matches. Try copying plan.md to see what happens when two paths share a hash.';
 }
-get('scenario').onchange=report;
-report();
+function applyPreset() {
+  for (const box of edits) box.checked = Boolean(Number(preset.value) & Number(box.value));
+  report();
+}
+preset.onchange = applyPreset;
+for (const box of edits) box.onchange = report;
+preset.value = '7';
+applyPreset();
+
 let index=0, score=0, locked=false;
+function recordMistake(title, chosen, answer, explanation) {
+  const item = document.createElement('li');
+  const heading = document.createElement('strong');
+  heading.textContent = title;
+  item.append(heading, ' You chose “' + chosen + '”. Correct answer: ' + answer + '. ' + explanation);
+  get('mistakes').append(item);
+}
 function renderQuiz() {
   locked=false;
   const [title,code,options]=questions[index];
@@ -192,6 +280,7 @@ function renderQuiz() {
   get('advance').hidden=true;
   get('choices').replaceChildren(...options.map((option,i)=>{
     const button=document.createElement('button');
+    button.type='button';
     button.textContent=option;
     button.onclick=()=>{
       if(locked)return;
@@ -199,6 +288,7 @@ function renderQuiz() {
       const correct=grade(index,i);
       if(correct)score++;
       const answer=questions[index][3];
+      if (!correct) recordMistake(title, option, options[answer], questions[index][4]);
       Array.from(get('choices').children).forEach((b,j)=>{
         b.disabled=true;
         if(j===answer)b.className='right';
@@ -209,14 +299,22 @@ function renderQuiz() {
       get('feedback').textContent=(correct?'Correct. ':'Answer: '+options[answer]+'. ')+questions[index][4]+(last?' Final score '+score+' / '+questions.length+'.':'');
       get('advance').textContent=last?'Retry quiz':'Next question →';
       get('advance').hidden=false;
-      get('advance').focus({preventScroll:true});
+      get('review').hidden = !last || score === questions.length;
+      const next = get('review').hidden ? get('advance') : get('review').querySelector('summary');
+      next.focus();
+      next.scrollIntoView({block:'nearest'});
     };
     return button;
   }));
 }
 get('advance').onclick=()=>{
   if(!locked)return;
-  if(++index===questions.length){index=0;score=0;}
+  if (++index === questions.length) {
+    index = score = 0;
+    get('review').open = false;
+    get('review').hidden = true;
+    get('mistakes').replaceChildren();
+  }
   renderQuiz();
   get('prompt').focus();
 };

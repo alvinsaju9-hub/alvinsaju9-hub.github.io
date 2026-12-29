@@ -6,9 +6,16 @@ A lightweight personal site built with HTML, CSS, inline SVG and vanilla JavaScr
 
 ## Try the interactive examples
 
-[FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) · [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz)
+### [FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo)
 
-- **FileWatch Lite** — Choose mixed changes, a copy, a deletion or no edits. Compare the before and after columns. Letters represent synthetic hashes, and a dash represents an absent path. A copied file has a new path even if its contents match. No local folder access is needed.
-- **Python review quiz** — Choose one prediction for each of four examples, read the explanation and select Next question. Retry resets the final score. Python snippets are displayed as text and never executed.
+Choose a preset or toggle any of four edits to build a second sample inventory. Read across each row to compare the original path and its content hash with the new snapshot. The totals update immediately. Letters represent synthetic hashes and a dash means a path is absent.
 
-Both features run locally in the browser without tracking or external libraries. Enable JavaScript to interact. Use Tab to navigate and Enter or Space to activate buttons.
+- **Mixed changes** shows one new, one changed, one missing and one unchanged path.
+- Choose **No edits**, then **Copy plan.md**. The new copy shares the original hash but has a different path. The three original files remain unchanged.
+- Select a preset again to reset the edits. The demo never reads your folders.
+
+### [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz)
+
+Predict the outcome of six examples covering empty inputs, default arguments, zero values, missing keys, list aliases and filename filters. Choose one answer per question, read the explanation and select **Next question**. Each correct answer earns one point. After the final score, expand **Review missed answers** if you made mistakes. **Retry quiz** clears the score and review.
+
+Both features run locally without tracking, uploads or external libraries. Python snippets are displayed as text and never executed. Enable JavaScript, use Tab to move between controls, use the arrow keys for presets and press Space to toggle an edit or activate a button.
