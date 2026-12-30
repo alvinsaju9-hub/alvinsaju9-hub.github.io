@@ -42,3 +42,26 @@ No internet permission, overlays, accessibility service, root, game modification
 Build verification: Android SDK 35, target API 34; seven JVM checks for PIN validation, random salt, correct/wrong PIN, salt isolation and malformed hashes; APK signature v2/v3, manifest and ZIP verified. Physical Android device and Free Fire gameplay testing are pending.
 
 SHA-256: `781a2bb529ed9ada5134198cc8517ea72584fe3832a9c8618a753bb4d56742a7`
+
+## AS Workshop project shelf
+
+[Open the project showcase](https://alvinsaju9-hub.github.io/#showcase) · [Customization guide](https://alvinsaju9-hub.github.io/#customize)
+
+The portfolio now introduces four projects using an original AS workshop monogram, a typed name mark, and lightweight CSS perspective illustrations. The cards link to the real project guides and distinguish installable APKs from source archives.
+
+| Project | Purpose | Download / availability |
+| --- | --- | --- |
+| AutoRefactor AI | Review and compare proposed Python changes without automatic execution | [Source ZIP](https://github.com/alvinsaju9-hub/AutoRefactor-AI/archive/refs/heads/main.zip) · [demo](https://alvinsaju9-hub.github.io/#autorefactor-demo) |
+| FileWatch Lite | Detect changes between folder snapshots | [Source ZIP](https://github.com/alvinsaju9-hub/FileWatch-Lite/archive/refs/heads/main.zip) · [demo](https://alvinsaju9-hub.github.io/#filewatch-demo) |
+| AS Game Guard Lite | Android navigation-settings helper and game launcher | [Signed APK](https://alvinsaju9-hub.github.io/downloads/ASGameGuardLite-v1.0.0.apk); closed source |
+| AS Utility Lite | Android power-menu, lock, volume, flashlight and device controls | [Source ZIP](https://github.com/alvinsaju9-hub/AS-Utility-Lite/archive/refs/heads/main.zip); public release APK pending |
+
+## Customize the portfolio
+
+1. Edit `index.html` and open it in your browser. The site needs no npm, build step or external runtime.
+2. Search for **AS workshop identity** inside the style block. Change the tokens `--ink` (background), `--steel` (metal plate), `--brass` (name mark), `--mint` (actions) and `--paper` (headings). Keep text contrast readable.
+3. Edit the original vector in `assets/as-workshop-mark.svg`. The hero and footer use a typed italic name mark; replace the name if desired. The new mark is also used on the GitHub profile README.
+4. Search for `id="showcase"` and edit the product cards, one per project. Retain distinct labels for an actual APK and a source ZIP. Keep the existing demo IDs and JavaScript unchanged.
+5. Update the project-specific setup sections (`#work`, `#files`, `#gameguard`, `#utility`) and this README to match verified releases. The Utility Lite APK must not be labeled available until a public release is verified. Never upload private code or signing materials here.
+6. CSS keyframes `align-dial` and `settle-mark` animate the hero once; plate and download button transitions respond to hover or keyboard focus. Reduced-motion mode disables animations. Change durations in the CSS rather than introducing heavy animation libraries.
+7. Test mobile and desktop, Tab keyboard navigation, all three old demos, actual download URLs, and then commit to main. GitHub Pages publishes the static site after the workflow passes.
