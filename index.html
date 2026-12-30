@@ -146,12 +146,13 @@ html{scroll-behavior:smooth}
 <p>I wanted a quick way to see what changed in a folder. FileWatch saves a snapshot and compares it with the folder the next time you check. Your files stay on your computer.</p>
 <small>Python 3.12 · Standard library</small>
 <div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows">Try the Windows demo ↗</a><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/filewatch.py">View source ↗</a><a href="#filewatch-demo">Compare sample files ↓</a></div>
-<p><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/actions/workflows/tests.yml">Six tests on Windows and Linux ↗</a></p></div>
+<p><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/actions/workflows/tests.yml">Eight tests on Windows and Linux ↗</a></p></div>
 <div class="window"><div class="bar">FileWatch Lite <span>Sample report</span></div>
 <div class="result"><b>NEW</b><span>ideas.txt</span><b>CHANGED</b><span>notes.txt</span><b>MISSING</b><span>draft.txt</span></div>
 <div class="note"><p>Try changing “one” to “two” in notes.txt. The file stays the same size, but its SHA-256 hash changes. That’s how FileWatch spots the edit.</p></div>
 <details><summary>How to run a comparison</summary><p>Open PowerShell in the project folder. Put a few files in a folder called demo. Run the first command, edit a file in demo, then run the second command.</p>
 <code>py -3.12 filewatch.py save demo snapshot.json</code><code>py -3.12 filewatch.py check demo snapshot.json</code></details>
+<details><summary>What if a path appears twice?</summary><p>If a snapshot lists two hashes for notes.txt, Python normally keeps the last one. That could hide an edit. FileWatch now stops with an error if a path appears twice, even if both hashes match.</p><p><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite#duplicate-paths">Try the duplicate path example in PowerShell ↗</a></p></details>
 <details><summary>What the report can tell you</summary><p>Save the snapshot outside the folder you’re checking and keep it safe. FileWatch can show you what changed between scans. It can’t tell you who made the change or why.</p></details></div></section>
 <section class="grid lab" id="filewatch-demo">
 <div><div class="kicker">Interactive / 01</div><h2>FileWatch Lite demo</h2>

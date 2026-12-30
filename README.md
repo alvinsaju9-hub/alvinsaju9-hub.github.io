@@ -14,6 +14,8 @@ Choose a preset or toggle any of four edits to build a second sample inventory. 
 - Choose **No edits**, then **Copy plan.md**. The new copy shares the original hash but has a different path. The three original files remain unchanged.
 - Select a preset again to reset the edits. The demo never reads your folders.
 
+The browser demo starts with one entry per path. To see how the Python app handles a snapshot that lists the same path twice, follow the [PowerShell example](https://github.com/alvinsaju9-hub/FileWatch-Lite#duplicate-paths). It uses sample hashes and exits with code 2 before comparing any files.
+
 ### [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz)
 
 Predict the outcome of six examples covering empty inputs, default arguments, zero values, missing keys, list aliases and filename filters. Choose one answer per question, read the explanation and select **Next question**. Each correct answer earns one point. After the final score, expand **Review missed answers** if you made mistakes. **Retry quiz** clears the score and review.
