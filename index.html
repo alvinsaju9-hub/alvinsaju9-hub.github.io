@@ -117,11 +117,22 @@ html{scroll-behavior:smooth}
 @media(max-width:1030px){.edits label{font-size:14px;padding:8px;gap:6px;overflow-wrap:anywhere}}
 @media(max-width:420px){.lab .bar,#insight,#summary{padding:14px}}
 @media(max-width:360px){.edit-grid{grid-template-columns:1fr}header{flex-wrap:wrap}nav{flex-wrap:wrap}.lab table{table-layout:fixed}.lab :is(th,td){overflow-wrap:anywhere}.lab th:last-child{width:29%}}
+#autorefactor-demo{min-width:0;scroll-margin-top:20px}
+#autorefactor-demo .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#ar-case{min-width:0;max-width:100%;background:#102636;color:white;font:16px Arial,sans-serif;border:1px solid #456375;border-radius:8px;cursor:pointer;min-height:44px;padding:6px 10px}
+#ar-case:focus-visible{outline:3px solid #ffc675;outline-offset:3px}
+#ar-count{padding:12px 18px;color:var(--mint);font:14px/1.5 monospace}
+#ar-lines code{line-height:1.55;padding:4px 14px;font-size:clamp(12px,1.05vw,14px);overflow-wrap:anywhere;tab-size:4}
+#autorefactor-demo .note{margin:12px 0 0;padding:13px 18px 6px}
+#ar-note{margin:0;font:15px/1.5 Arial,sans-serif;color:#d4e4ec}
+#ar-save{display:inline-flex;align-items:center;min-height:44px;color:var(--mint);font:600 14px Arial,sans-serif}
+#ar-save:hover{text-decoration:underline}
+@media(prefers-reduced-motion:no-preference){#ar-lines code{animation:reveal .2s ease-out}}
 </style>
 </head>
 <body id="top">
 <header><a class="brand" href="#top"><img src="alvin-saju.png" alt="AS" width="48" height="48"><span>Alvin Saju</span></a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#filewatch-demo">Demo</a><a href="#python-quiz">Quiz</a><a href="#about">About</a><a href="https://github.com/alvinsaju9-hub">GitHub ↗</a></nav></header>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#filewatch-demo">Files</a><a href="#python-quiz">Quiz</a><a href="#about">About</a><a href="https://github.com/alvinsaju9-hub">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
 <div><div class="kicker">Python developer · Jaipur, India</div>
@@ -132,14 +143,16 @@ html{scroll-behavior:smooth}
 <ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.130" transform="rotate(-52.00 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.139" transform="rotate(-48.35 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.148" transform="rotate(-44.70 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.157" transform="rotate(-41.05 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.166" transform="rotate(-37.40 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.175" transform="rotate(-33.75 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.184" transform="rotate(-30.10 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.193" transform="rotate(-26.45 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.202" transform="rotate(-22.80 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.211" transform="rotate(-19.15 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.220" transform="rotate(-15.50 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.229" transform="rotate(-11.85 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.238" transform="rotate(-8.20 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.247" transform="rotate(-4.55 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.256" transform="rotate(-0.90 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.265" transform="rotate(2.75 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.274" transform="rotate(6.40 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.283" transform="rotate(10.05 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.292" transform="rotate(13.70 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.301" transform="rotate(17.35 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.310" transform="rotate(21.00 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.319" transform="rotate(24.65 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.328" transform="rotate(28.30 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.337" transform="rotate(31.95 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.346" transform="rotate(35.60 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.355" transform="rotate(39.25 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.364" transform="rotate(42.90 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.373" transform="rotate(46.55 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.382" transform="rotate(50.20 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.391" transform="rotate(53.85 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.400" transform="rotate(57.50 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.409" transform="rotate(61.15 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.418" transform="rotate(64.80 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.427" transform="rotate(68.45 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.436" transform="rotate(72.10 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.445" transform="rotate(75.75 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.454" transform="rotate(79.40 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.463" transform="rotate(83.05 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.472" transform="rotate(86.70 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.481" transform="rotate(90.35 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.490" transform="rotate(94.00 250 250)"/><ellipse cx="250" cy="250" rx="233" ry="139" stroke-opacity="0.499" transform="rotate(97.65 250 250)"/></svg><img src="alvin-saju.png" alt=""></div></section>
 <section id="work" class="grid">
 <div><div class="kicker">01 / AI code review</div><h2>AutoRefactor AI</h2>
-<p>The first version ran AI-generated fixes automatically. I wanted to read the changes first, so I moved testing out of the web app. Now I can review each line before deciding what to keep.</p>
-<small>Python 3.12 · Streamlit · Groq</small>
-<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/AutoRefactor-AI">View source ↗</a><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md">Why I changed it ↗</a><a href="#python-quiz">Try the review quiz ↓</a></div></div>
-<div class="window"><div class="bar">scores.py <span>Example diff</span></div>
-<code>  def average(scores):</code>
-<code class="del">− return sum(scores) / len(scores)</code>
-<code class="add">+ if not scores:<br>+ &nbsp;&nbsp;&nbsp; return 0.0<br>+ return sum(scores) / len(scores)</code>
-<div class="note">Why return zero?<br>There are no scores to average. For this example, the test expects 0.0.</div>
+<p>I use this to read a fix before I try it. I can compare two versions on my computer without an API key, or ask Groq for a suggestion. The app counts added and removed lines and lets me download the diff as text.</p>
+<small>Python 3.12 · Streamlit · Optional Groq</small>
+<div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/AutoRefactor-AI#quick-start">Run it locally ↗</a><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI">View source ↗</a><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md">Why I changed it ↗</a></div>
+<p>Pick one of three examples to see the changes. This demo shows sample text only. It never runs Python or calls an AI model.</p></div>
+<div class="window" id="autorefactor-demo">
+<div class="bar"><label for="ar-case">Review an example</label><select id="ar-case"><option value="0">Age lookup</option><option value="1" selected>Average score</option><option value="2">First and last items</option></select></div>
+<div id="ar-count" role="status"></div>
+<div id="ar-lines" aria-label="Example code changes" role="group"></div>
+<div class="note"><p id="ar-note"></p><a id="ar-save" download="review.diff.txt">Download example diff ↓</a></div>
+<noscript><p>Enable JavaScript to switch examples or use the project README.</p></noscript>
 </div></section>
 <section class="grid" id="files">
 <div><div class="kicker">02 / File integrity</div><h2>FileWatch Lite</h2>
@@ -193,12 +206,56 @@ html{scroll-behavior:smooth}
 <button id="advance" type="button" hidden>Next question</button></div></div></section>
 <section class="grid" id="about"><div><div class="kicker">About me</div><h2>How I learn<i>.</i></h2>
 <p>When I’m learning Python, I like to guess what a few lines of code will do before I run them. If I get it wrong, I change one line and try again. That’s the idea behind the quiz.</p></div>
-<div><details open><summary>How do I test AutoRefactor?</summary><p>I use 12 tests to check things like missing inputs, timeouts and UTF-8 files. They simulate starting a process so the sample code never runs. GitHub Actions runs the tests on Windows and Linux.</p></details>
+<div><details open><summary>How do I test AutoRefactor?</summary><p>I use 19 tests. Seven check the preview, including line counts, indentation and what gets shared. The other twelve check file handling and the separate test runner. Process launches are simulated. GitHub Actions runs the checks on Windows and Linux.</p></details>
 <details><summary>Is the test runner safe for unfamiliar code?</summary><p>No. The runner can access the same files you can. Only use it with code and tests you trust. The web app just shows a preview.</p></details>
 <details><summary>What am I learning next?</summary><p>I’m learning how Linux decides which files a program can read and how programs communicate over a network.</p></details>
 <div class="links"><a href="https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml">AutoRefactor test results ↗</a></div></div></section>
 </main><footer><span>Alvin Saju · Jaipur, India</span><a href="#top">Back to top ↑</a></footer>
 <script>
+// Static examples from the Python app. No code is run in the demo.
+function startReview() {
+  const examples = [
+  {
+    "diff": "--- app_legacy.py\n+++ proposal.py\n@@ -1,6 +1,4 @@\n def process_user_data(user_dict):\n-    # Deprecated function in Python 3\n-    if user_dict.has_key(\"age\"):\n+    if \"age\" in user_dict:\n         return \"Adult\" if user_dict[\"age\"] > 18 else \"Minor\"\n-    # TypeError bug\n-    return \"Unknown user \" + None\n\\ No newline at end of file\n+    return \"Unknown user\"\n\\ No newline at end of file\n",
+    "added": 2,
+    "removed": 4,
+    "note": "The new code checks for an age with “in” and returns text when it’s missing. What should happen if the age is exactly 18?"
+  },
+  {
+    "diff": "--- app_legacy.py\n+++ proposal.py\n@@ -1,6 +1,5 @@\n def calculate_average(numbers, metadata):\n     total = sum(numbers)\n-    # ZeroDivisionError when list is empty\n-    avg = total / len(numbers)\n-    # KeyError bug\n-    return f\"{metadata['title']}: {avg}\"\n\\ No newline at end of file\n+    avg = total / len(numbers) if numbers else 0.0\n+    title = metadata.get(\"title\", \"Score\")\n+    return f\"{title}: {avg}\"\n\\ No newline at end of file\n",
+    "added": 3,
+    "removed": 4,
+    "note": "An empty list now gives 0.0 and a missing title defaults to “Score”. Would you rather show “No results” when nobody has taken the test?"
+  },
+  {
+    "diff": "--- app_legacy.py\n+++ proposal.py\n@@ -1,3 +1,4 @@\n def get_first_and_last(items):\n-    # IndexError when empty & TypeError concatenation\n-    return items[0] + \" & \" + items[-1]\n\\ No newline at end of file\n+    if not items:\n+        return \"N/A\"\n+    return f\"{items[0]} & {items[-1]}\"\n\\ No newline at end of file\n",
+    "added": 3,
+    "removed": 2,
+    "note": "The empty list returns “N/A”. Formatting both items as text also works with numbers. A one-item list still repeats the same value."
+  }
+];
+  const picker = document.getElementById('ar-case');
+  function showReview() {
+    const sample = examples[Number(picker.value)];
+    const lines = sample.diff.trimEnd().split('\n').slice(3);
+    const rows = lines.filter(line => !line.startsWith('\\ ')).map(line => {
+      const row = document.createElement('code');
+      row.className = line.startsWith('+') ? 'add' : line.startsWith('-') ? 'del' : '';
+      row.textContent = line;
+      return row;
+    });
+    document.getElementById('ar-lines').replaceChildren(...rows);
+    document.getElementById('ar-count').textContent =
+      sample.added + ' lines added · ' + sample.removed + ' removed';
+    document.getElementById('ar-note').textContent = sample.note;
+    document.getElementById('ar-save').href =
+      'data:text/plain;charset=utf-8,' + encodeURIComponent(sample.diff);
+  }
+  picker.addEventListener('change', showReview);
+  showReview();
+}
+startReview();
+
 const baseline = {'draft.txt':'A', 'notes.txt':'B', 'plan.md':'C'};
 function snapshot(edits) {
   const after = {...baseline};

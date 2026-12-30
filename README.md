@@ -6,6 +6,10 @@ A lightweight personal site built with HTML, CSS, inline SVG and vanilla JavaScr
 
 ## Try the interactive examples
 
+### [AutoRefactor AI demo](https://alvinsaju9-hub.github.io/#autorefactor-demo)
+
+Choose **Age lookup**, **Average score** or **First and last items**. Read the signed lines and the review question, then select **Download example diff** for a plain-text copy with file headers. The score example shows three additions and four removals. These are fixed examples from [AutoRefactor AI](https://github.com/alvinsaju9-hub/AutoRefactor-AI#local-comparison). Run the Streamlit app locally to compare your own code. It can compare two texts without a Groq key.
+
 ### [FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo)
 
 Choose a preset or toggle any of four edits to build a second sample inventory. Read across each row to compare the original path and its content hash with the new snapshot. The totals update immediately. Letters represent synthetic hashes and a dash means a path is absent.
@@ -20,4 +24,4 @@ The browser demo starts with one entry per path. To see how the Python app handl
 
 Predict the outcome of six examples covering empty inputs, default arguments, zero values, missing keys, list aliases and filename filters. Choose one answer per question, read the explanation and select **Next question**. Each correct answer earns one point. After the final score, expand **Review missed answers** if you made mistakes. **Retry quiz** clears the score and review.
 
-Both features run locally without tracking, uploads or external libraries. Python snippets are displayed as text and never executed. Enable JavaScript, use Tab to move between controls, use the arrow keys for presets and press Space to toggle an edit or activate a button.
+All three examples run locally without tracking, uploads or external libraries. Python snippets are displayed as text and never executed. Enable JavaScript, use Tab to move between controls, use the arrow keys for presets and press Space to toggle an edit or activate a button.
