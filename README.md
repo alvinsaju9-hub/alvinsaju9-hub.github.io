@@ -2,7 +2,7 @@
 
 [Open the website](https://alvinsaju9-hub.github.io/) · [GitHub profile](https://github.com/alvinsaju9-hub)
 
-A lightweight portfolio built with HTML, CSS and JavaScript. The public website contains illustrative examples and usage guides, not the implementation of AutoRefactor AI or the Android applications.
+A lightweight, dark-theme portfolio built with HTML, CSS and JavaScript. Project preview images are rendered from the public code review and quiz examples and actual FileWatch CLI output on synthetic files; they are not screenshots of private apps. The public website contains illustrative examples and usage guides, not the implementation of AutoRefactor AI or the Android applications.
 
 | Project | What it does | Where to learn |
 | --- | --- | --- |
@@ -34,6 +34,7 @@ Version 1.1.1 · Android 6+. A normal Android app cannot switch on a fully power
 1. Open `index.html` in a browser. No build steps or external dependencies.
 2. Edit the CSS under **AS visual identity** to customize paper, ink, muted text, blue, border and surface colors. Keep contrast and mobile readability.
 3. Edit the project cards under `#showcase` and their corresponding guides. Only publish authorized binary downloads or open-source materials; never add private source, keys or secrets.
-4. Preserve demo IDs and JavaScript behavior. Check links, keyboard controls, reduced motion and mobile layouts after changes.
+4. Keep preview images truthful: use sample data, real output, or actual screenshots, keep file sizes small, and include descriptive alt text.
+5. Preserve demo IDs and JavaScript behavior. Check links, keyboard controls, reduced motion and mobile layouts after changes.
 
 The AS logo is presented as a small identification mark, not offered for download or reuse. The public website code is separate from private application code.

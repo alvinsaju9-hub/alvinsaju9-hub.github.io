@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alvin Saju | Alvin Saju | Projects</title>
+<title>Alvin Saju — Projects & learning</title>
 <meta name="description" content="Explore Alvin Saju’s practical Python, application security and Android projects: examples, setup guides, verified downloads and test results.">
 <link rel="icon" href="assets/as-mark-preview.png">
 <meta property="og:image" content="https://alvinsaju9-hub.github.io/alvin-saju.png">
@@ -41,6 +41,54 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;pa
 .lab button.right:hover:not(:disabled),.lab button#advance:hover:not(:disabled){background:#c8f0ea;color:#102128}
 .lab button:disabled{opacity:1}
 @media(max-width:380px){.plate{width:42px;height:42px}}
+
+/* AS portfolio layout: real demo captures and concise project cards. */
+:root{--paper:#101922;--white:#17242f;--ink:#edf2f5;--muted:#b4c4d0;--line:#344756;--blue:#9dd9dc;--deep:#dce9e9;--sky:#253e48}
+body{background:radial-gradient(ellipse 80% 600px at 100% 0%,#203749 0%,transparent 76%),var(--paper)}
+header,main,footer{width:min(1120px,92%)}
+header{padding:18px 0}
+.brand img{width:38px;height:38px}
+nav{gap:22px}
+nav a{min-height:44px}
+nav a:last-child{border:1px solid #45616f;border-radius:8px;padding:0 13px}
+.hero{gap:5%;padding:78px 0 70px;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}
+.hero h1{font-size:clamp(50px,6.6vw,88px);margin:12px 0 16px}
+.hero-tagline{font-size:clamp(26px,3.5vw,42px);color:var(--ink);letter-spacing:-.045em;font-weight:600}
+.hero p{font-size:18px;line-height:1.7;margin-top:16px;max-width:45ch}
+.hero-visual{margin:0;min-width:0;background:#131f29;border:1px solid #465e6c;border-radius:15px;overflow:hidden;box-shadow:0 16px 42px #050e1760}
+.hero-visual img,.product-shot img{display:block;width:100%;height:auto;object-fit:contain}
+.hero-visual figcaption,.product-shot figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:13px;padding:12px 16px;border-top:1px solid var(--line)}
+.hero-visual figcaption a{min-height:44px;display:inline-flex;align-items:center;font-weight:650}
+.cta,.download{border-radius:8px;padding:10px 16px;box-shadow:none}
+.workshop{padding:46px 0 58px}
+.workshop-heading{margin-bottom:24px}
+.workshop-heading h2{margin:0}
+.workshop-heading p{margin:0}
+.release-rack{gap:18px}
+.product{border-radius:14px;box-shadow:none;background:var(--white)}
+.product[data-type=review],.product[data-type=files]{display:flex;flex-direction:column;gap:0;overflow:hidden;padding:0}
+.product[data-type=review] .product-copy,.product[data-type=files] .product-copy{padding:22px;display:flex;flex:1;flex-direction:column}
+.product[data-type=review] .product-actions,.product[data-type=files] .product-actions{margin-top:auto}
+.product-shot{margin:0;min-width:0;background:#0e1821;border-bottom:1px solid var(--line)}
+.product-shot img{aspect-ratio:720/420;object-fit:contain;object-position:center}
+.product-shot figcaption{padding:7px 14px;border-top:0;font-size:12px}
+.product[data-type=game],.product[data-type=utility]{align-items:start}
+.product-visual{background-image:none;border:1px solid var(--line)}
+.plate{background:none;border:0;box-shadow:none}
+.product h3{font-size:25px}
+.product p{margin:9px 0 17px}
+.product-meta{letter-spacing:.025em;color:#f0cc9a}
+.grid{padding:54px 0;gap:6%;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.window{border-color:#465e6c;box-shadow:0 4px 18px #050e172b}
+.bar{background:#243847}
+.lab button,#ar-case,.lab select{background:#142330}
+select,button{max-width:100%}
+#files .window code{overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #f0cc9a;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){.hero-visual{animation:show-panel .45s ease-out both}@keyframes show-panel{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.product:hover{transform:translateY(-2px);box-shadow:0 10px 26px #050e173b}}
+@media(max-width:800px){.hero,.grid{grid-template-columns:1fr;gap:26px;padding:40px 0}.hero{padding-top:42px}.hero p{max-width:60ch}.hero-visual{max-width:640px}.release-rack{grid-template-columns:1fr}.workshop{padding:36px 0}.workshop-heading p{margin-top:7px}nav{gap:8px 16px}.product[data-type=review] .product-copy,.product[data-type=files] .product-copy{padding:18px}}
+@media(max-width:430px){header,main,footer{width:92%}header{gap:4px;padding:12px 0}nav{gap:0 13px;font-size:13px}nav a:last-child{padding:0 8px}.hero h1{font-size:clamp(46px,12vw,65px)}.hero-visual figcaption{padding:7px 12px;gap:0}.hero-visual figcaption span{width:100%}.product h3{font-size:22px}.product-shot figcaption{font-size:11px}.product-actions{gap:8px 13px}.grid{padding:35px 0}.footer-credit .signature{font-size:18px}}
+
 </style>
 </head>
 <body id="top">
@@ -49,15 +97,15 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;pa
 <main>
 <section class="hero">
 <div><div class="kicker">Jaipur, India · Python &amp; application security</div>
-<h1>Alvin Saju<i>.</i></h1><div class="hero-tagline">Software that solves everyday problems.</div>
-<p>I’m learning Python, AI and application security by making things I would actually use. Review code, track file changes or try a lightweight Android utility. Explore the projects below for usage instructions, examples and available app downloads.</p>
+<h1>Alvin Saju<i>.</i></h1><div class="hero-tagline">Learning by building.</div>
+<p>I’m learning Python, AI and application security by building tools I would use myself. Here you can try my project demos, read the guides and find available downloads.</p>
 <div class="links"><a class="cta" href="#showcase">View projects ↓</a><a href="https://github.com/alvinsaju9-hub">GitHub profile ↗</a></div>
-<div class="signature" aria-label="Alvin Saju, name mark">Alvin Saju</div></div>
-<div class="hero-preview" aria-label="Illustration of project examples"><div class="preview-card"><div class="preview-top"><b>AutoRefactor AI</b><span>Code comparison</span></div><div class="preview-title">Review a proposed fix</div><div class="preview-lines"><span class="removed">− average = total / count</span><span class="added">+ average = total / count if count else 0</span></div></div><div class="preview-card"><div class="preview-top"><b>FileWatch Lite</b><span>Folder check</span></div><div class="preview-title">Find what's changed.</div><div class="preview-footer"><span>notes.txt</span><strong>Changed</strong></div><div class="preview-footer"><span>draft.txt</span><strong>Missing</strong></div></div><p class="preview-caption">Illustrative examples · No live data</p></div></section>
-<section class="workshop" id="showcase" aria-labelledby="workshop-title"><div class="workshop-heading"><div><div class="kicker">Selected work</div><h2 id="workshop-title">Projects<i>.</i></h2></div><p>Choose a project to see what it solves, how to use it, and which files are available.</p></div><div class="release-rack"><article class="product" data-type="review"><div class="product-visual" aria-hidden="true"><div class="plate"><svg viewBox="0 0 48 52" aria-hidden="true"><rect x="6" y="4" width="36" height="44" rx="3"/><path d="M13 14h22M13 21h14M13 30h11M17 27v6M27 39h8M31 35v8"/></svg></div></div><div class="product-copy"><span class="product-meta">Python · Private source</span><h3>AutoRefactor AI</h3><p>Review an AI suggestion before trying it. Compare versions, count changes, and download a readable diff.</p><div class="product-actions"><a class="cta" href="#autorefactor-demo">Try example</a><a class="secondary-link" href="#work">How it works →</a></div></div></article>
-<article class="product" data-type="files"><div class="product-visual" aria-hidden="true"><div class="plate"><svg viewBox="0 0 48 52" aria-hidden="true"><path d="M5 13h14l5 5h19v24H5zM9 9h12l5 4h14M13 27h21M13 34h13"/><circle cx="36" cy="35" r="3"/></svg></div></div><div class="product-copy"><span class="product-meta">Python · Public source</span><h3>FileWatch Lite</h3><p>Catch same-size edits. Compare folder snapshots by file hashes without sending your files anywhere.</p><div class="product-actions"><a class="download" href="https://github.com/alvinsaju9-hub/FileWatch-Lite/archive/refs/heads/main.zip">↓ Source ZIP</a><a class="secondary-link" href="#files">Usage & demo →</a></div></div></article>
+</div>
+<figure class="hero-visual"><img src="assets/python-quiz-demo.png" width="720" height="440" alt="A preview of the first Python quiz question and three possible answers."><figcaption><span>Python review quiz · sample question</span><a href="#python-quiz">Try the quiz →</a></figcaption></figure></section>
+<section class="workshop" id="showcase" aria-labelledby="workshop-title"><div class="workshop-heading"><div><h2 id="workshop-title">Projects<i>.</i></h2></div><p>Demos, setup guides and downloads.</p></div><div class="release-rack"><article class="product" data-type="review"><figure class="product-shot"><img src="assets/autorefactor-demo.png" width="720" height="420" alt="An excerpt from the public AutoRefactor demo highlighting an added and removed line." loading="lazy" decoding="async"><figcaption>Public demo · sample data</figcaption></figure><div class="product-copy"><span class="product-meta">Python · Private source</span><h3>AutoRefactor AI</h3><p>Review an AI suggestion before trying it. Compare versions, count changes, and download a readable diff.</p><div class="product-actions"><a class="cta" href="#autorefactor-demo">Try example</a><a class="secondary-link" href="#work">How it works →</a></div></div></article>
+<article class="product" data-type="files"><figure class="product-shot"><img src="assets/filewatch-demo.png" width="720" height="420" alt="Real FileWatch CLI output from a synthetic folder showing new, changed, missing and unchanged files." loading="lazy" decoding="async"><figcaption>CLI output · sample folder</figcaption></figure><div class="product-copy"><span class="product-meta">Python · Public source</span><h3>FileWatch Lite</h3><p>Catch same-size edits. Compare folder snapshots by file hashes without sending your files anywhere.</p><div class="product-actions"><a class="download" href="https://github.com/alvinsaju9-hub/FileWatch-Lite/archive/refs/heads/main.zip">↓ Source ZIP</a><a class="secondary-link" href="#files">Usage & demo →</a></div></div></article>
 <article class="product" data-type="game"><div class="product-visual" aria-hidden="true"><div class="plate"><svg viewBox="0 0 48 52" aria-hidden="true"><rect x="4" y="13" width="40" height="25" rx="5"/><path d="M10 21h10M15 16v10M28 27l4 4 7-9"/><circle cx="36" cy="18" r="1.5"/></svg></div></div><div class="product-copy"><span class="product-meta">Android 8+ · v1.0.0 · Signed APK</span><h3>AS Game Guard Lite</h3><p>Find stock navigation protection and launch games from a PIN-gated helper panel.</p><div class="product-actions"><a class="download" href="downloads/ASGameGuardLite-v1.0.0.apk" download>Download APK</a><a class="secondary-link" href="#gameguard">Setup & limits →</a></div></div></article>
-<article class="product" data-type="utility"><div class="product-visual" aria-hidden="true"><div class="plate"><svg viewBox="0 0 48 52" aria-hidden="true"><rect x="10" y="4" width="28" height="44" rx="4"/><path d="M20 11h8M24 17v9M18 20a8 8 0 1 0 12 0M19 42h10"/></svg></div></div><div class="product-copy"><span class="product-meta">Android 6+ · v1.1.1 · Signed build</span><h3>AS Utility Lite</h3><p>Everyday phone tools in a small native Android app: power menu, lock, volume, flashlight and device info.</p><div class="product-actions"><a class="cta" href="#utility">View features</a><a class="secondary-link" href="#utility">Features & setup →</a></div><span class="release-pending">Signed build tested; public APK release pending.</span></div></article></div><p class="section-note">AutoRefactor AI, Game Guard and Utility Lite source are not available for public download. FileWatch Lite is open source.</p></section>
+<article class="product" data-type="utility"><div class="product-visual" aria-hidden="true"><div class="plate"><svg viewBox="0 0 48 52" aria-hidden="true"><rect x="10" y="4" width="28" height="44" rx="4"/><path d="M20 11h8M24 17v9M18 20a8 8 0 1 0 12 0M19 42h10"/></svg></div></div><div class="product-copy"><span class="product-meta">Android 6+ · v1.1.1 · Signed build</span><h3>AS Utility Lite</h3><p>Everyday phone tools in a small native Android app: power menu, lock, volume, flashlight and device info.</p><div class="product-actions"><a class="cta" href="#utility">Features &amp; setup →</a></div><span class="release-pending">Signed build tested; public APK release pending.</span></div></article></div><p class="section-note">AutoRefactor AI, Game Guard and Utility Lite source are not available for public download. FileWatch Lite is open source.</p></section>
 <section id="work" class="grid">
 <div><div class="kicker">01 / AI code review</div><h2>AutoRefactor AI</h2>
 <p>I use this to read a fix before I try it. I can compare two versions on my computer without an API key, or ask Groq for a suggestion. The app counts added and removed lines and lets me download the diff as text.</p>
@@ -76,7 +124,7 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;pa
 <p>I wanted a quick way to see what changed in a folder. FileWatch saves a snapshot and compares it with the folder the next time you check. Your files stay on your computer.</p>
 <small>Python 3.12 · Standard library</small>
 <div class="links"><a class="cta" href="https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows">Try the Windows demo ↗</a><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/filewatch.py">View source ↗</a><a href="#filewatch-demo">Compare sample files ↓</a></div>
-<p><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/actions/workflows/tests.yml">Eight tests on Windows and Linux ↗</a></p></div>
+<p><a href="https://github.com/alvinsaju9-hub/FileWatch-Lite/actions/workflows/tests.yml">Windows and Linux test workflow ↗</a></p></div>
 <div class="window"><div class="bar">FileWatch Lite <span>Sample report</span></div>
 <div class="result"><b>NEW</b><span>ideas.txt</span><b>CHANGED</b><span>notes.txt</span><b>MISSING</b><span>draft.txt</span></div>
 <div class="note"><p>Try changing “one” to “two” in notes.txt. The file stays the same size, but its SHA-256 hash changes. That’s how FileWatch spots the edit.</p></div>
