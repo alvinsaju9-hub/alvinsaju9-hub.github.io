@@ -2,12 +2,13 @@
 
 [Open the website](https://alvinsaju9-hub.github.io/) · [GitHub profile](https://github.com/alvinsaju9-hub)
 
-A lightweight, dark-theme portfolio built with HTML, CSS and JavaScript. Project preview images are rendered from the public code review and quiz examples and actual FileWatch CLI output on synthetic files; they are not screenshots of private apps. The public website contains illustrative examples and usage guides, not the implementation of AutoRefactor AI or the Android applications.
+A lightweight, dark-theme portfolio built with HTML, CSS and JavaScript. Project preview images are rendered from the public code review and quiz examples and actual FileWatch and EnvCheck CLI output on synthetic files; they are not screenshots of private apps. The public website contains illustrative examples and usage guides, not the implementation of AutoRefactor AI or the Android applications.
 
 | Project | What it does | Where to learn |
 | --- | --- | --- |
 | AutoRefactor AI | Compare code changes without executing them automatically. Private application source. | [Example and usage](https://alvinsaju9-hub.github.io/#work) |
 | FileWatch Lite | Compare folder snapshots through content hashes, with optional unchanged-path and JSON reports. Open source. | [Demo](https://alvinsaju9-hub.github.io/#filewatch-demo) · [Repository](https://github.com/alvinsaju9-hub/FileWatch-Lite) |
+| EnvCheck Lite | Compare dotenv key declarations, with missing, empty, extra and duplicate checks; values are not printed. Open source. | [Example](https://alvinsaju9-hub.github.io/#envcheck) · [Repository](https://github.com/alvinsaju9-hub/EnvCheck-Lite) |
 | AS Game Guard Lite | Help find built-in navigation settings and open installed games. Closed source. | [Setup](https://alvinsaju9-hub.github.io/#gameguard) · [Signed APK](https://alvinsaju9-hub.github.io/downloads/ASGameGuardLite-v1.0.0.apk) |
 | AS Utility Lite | Bring supported Android device controls into a small offline dashboard. Private source. | [Features and setup](https://alvinsaju9-hub.github.io/#utility); verified signed build, public distribution pending approval. |
 
@@ -17,6 +18,7 @@ A lightweight, dark-theme portfolio built with HTML, CSS and JavaScript. Project
 - FileWatch: choose a folder scenario, then toggle edits. Sample hashes and paths are synthetic. The browser never reads your folders.
 - FileWatch CLI: use `check ... --show-unchanged` to list matching paths while keeping the normal exit-code behavior.
 - FileWatch CLI: add `--json` when another script needs a stable machine-readable report; exit codes stay the same.
+- EnvCheck: run the included synthetic configuration example to see missing, empty and extra keys. Keep real .env files local. [Windows and Linux tests](https://github.com/alvinsaju9-hub/EnvCheck-Lite/actions/runs/53149944015) passed.
 - Python quiz: answer six short questions and review the explanations. All snippets are displayed as text; no Python is executed.
 
 ## AS Game Guard Lite
