@@ -18,6 +18,7 @@ A lightweight, dark-theme portfolio built with HTML, CSS and JavaScript. Project
 - FileWatch: choose a folder scenario, then toggle edits. Sample hashes and paths are synthetic. The browser never reads your folders.
 - FileWatch CLI: use `check ... --show-unchanged` to list matching paths while keeping the normal exit-code behavior.
 - FileWatch CLI: add `--json` when another script needs a stable machine-readable report; exit codes stay the same.
+- FileWatch CLI: snapshots are limited to 8 MiB, validated before comparison, and rejected if oversized or malformed. [Reproduce the limit check](https://github.com/alvinsaju9-hub/FileWatch-Lite#snapshot-size-and-format-checks). This is an input bound, not a total RAM limit.
 - EnvCheck: run the included synthetic configuration example to see missing, empty and extra keys. Keep real .env files local. [Windows and Linux tests](https://github.com/alvinsaju9-hub/EnvCheck-Lite/actions/runs/53149944015) passed.
 - Python quiz: answer six short questions and review the explanations. All snippets are displayed as text; no Python is executed.
 
